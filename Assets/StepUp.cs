@@ -34,7 +34,7 @@ public class StepUp : MonoBehaviour
         //Input.GetKeyDown() = input checks the keys you press on the keyboard
         // GetKeyDown() checks if you press the key down this frame
         //KeyCode.R = name unity uses for R keyboard key
-        if (Input.GetKeyDown(KeyCode.R))
+        if (Input.GetKeyDown(KeyCode.R)) 
         {
             p1Choice = "rock"; //if player 1 presses, save p1Choice as rock
         }
