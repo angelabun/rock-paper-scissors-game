@@ -1,7 +1,7 @@
 using UnityEngine;
 using TMPro;
 
-//each player starts with 3 health each 
+//each player starts with 15 health each 
 public class StepUp : MonoBehaviour
 {
 
