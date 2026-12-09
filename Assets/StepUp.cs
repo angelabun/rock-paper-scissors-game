@@ -6,8 +6,8 @@ public class StepUp : MonoBehaviour
 {
 
     //health for player one and player 2
-    public int p1HP = 3;
-    public int p2HP = 3;
+    public int p1HP = 15;
+    public int p2HP = 15;
     
     //what each player picks 
     public string p1Choice = "";
