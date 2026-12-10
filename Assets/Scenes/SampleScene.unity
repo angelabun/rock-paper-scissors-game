@@ -483,8 +483,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: edc8f24d67da5408388c02a47ae9bd6f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StepUp
-  p1HP: 3
-  p2HP: 3
+  p1HP: 15
+  p2HP: 15
   p1Choice: 
   p2Choice: 
   gameText: {fileID: 1180944383}
